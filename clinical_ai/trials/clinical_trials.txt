@@ -1,0 +1,27 @@
+Study ID: CT-001
+Condition: Type 2 Diabetes
+Phase: Phase 3
+Participants: 1200
+Intervention: Metformin + Lifestyle modification
+Outcome: 18% reduction in HbA1c levels over 12 months
+Side Effects: Mild nausea, headache
+
+---
+
+Study ID: CT-002
+Condition: Breast Cancer
+Phase: Phase 2
+Participants: 350
+Intervention: Immunotherapy Drug X
+Outcome: Tumor shrinkage in 42% of patients
+Side Effects: Fatigue, immune-related inflammation
+
+---
+
+Study ID: CT-003
+Condition: Hypertension
+Phase: Phase 3
+Participants: 890
+Intervention: ACE Inhibitor Z
+Outcome: Average systolic BP reduction of 15 mmHg
+Side Effects: Dizziness, dry cough
